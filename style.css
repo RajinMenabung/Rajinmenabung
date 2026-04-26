@@ -1,0 +1,95 @@
+body {
+margin: 0;
+font-family: 'Segoe UI', sans-serif;
+background: linear-gradient(135deg, #6a11cb, #2575fc, #ff6a88);
+color: white;
+}
+
+/* Layout */
+.center {
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+.hidden { display: none; }
+
+/* Glass style */
+.glass {
+background: rgba(255,255,255,0.15);
+backdrop-filter: blur(15px);
+border-radius: 20px;
+padding: 20px;
+margin: 15px;
+box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Header */
+header {
+display: flex;
+justify-content: space-between;
+padding: 15px;
+}
+
+/* Inputs */
+input {
+width: 90%;
+padding: 10px;
+margin: 10px auto;
+border-radius: 10px;
+border: none;
+}
+
+/* Buttons */
+button {
+padding: 10px 15px;
+border-radius: 10px;
+border: none;
+background: white;
+color: #333;
+cursor: pointer;
+}
+button:hover {
+transform: scale(1.05);
+}
+
+/* Dashboard */
+.dashboard {
+display: flex;
+justify-content: space-around;
+text-align: center;
+}
+
+/* Grid */
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(160px,1fr));
+gap: 15px;
+padding: 15px;
+}
+
+.item {
+background: rgba(255,255,255,0.2);
+border-radius: 15px;
+padding: 10px;
+text-align: center;
+transition: 0.3s;
+}
+.item:hover {
+transform: translateY(-5px);
+}
+
+/* Progress */
+.progress-container {
+height: 15px;
+background: rgba(255,255,255,0.3);
+margin: 15px;
+border-radius: 10px;
+}
+#progress {
+height: 100%;
+width: 0%;
+border-radius: 10px;
+background: linear-gradient(90deg, #00f2fe, #4facfe);
+transition: 0.5s;
+}

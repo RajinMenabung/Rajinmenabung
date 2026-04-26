@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FlowSave</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body><!-- LOGIN --><div id="loginPage" class="center">
+  <div class="glass card">
+    <h1>FlowSave</h1>
+    <p>Smart Saving Routine</p>
+    <input id="username" placeholder="Username">
+    <input id="password" type="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p id="error"></p>
+  </div>
+</div><!-- APP --><div id="app" class="hidden">
+  <header>
+    <h2>💰 FlowSave</h2>
+    <button onclick="logout()">Logout</button>
+  </header>  <div class="dashboard glass">
+    <div>
+      <h3>Total Saved</h3>
+      <h1 id="saved">Rp 0</h1>
+    </div>
+    <div>
+      <h3>Target</h3>
+      <h1 id="target">Rp 0</h1>
+    </div>
+  </div>  <div class="glass controls">
+    <label>Daily Amount</label>
+    <input type="number" id="amountInput">
+    <button onclick="updateAmount()">Update</button>
+  </div>  <div class="progress-container">
+    <div id="progress"></div>
+  </div>  <div id="list" class="grid"></div>
+</div><script src="script.js"></script></body>
+</html>
